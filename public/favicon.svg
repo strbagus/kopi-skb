@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><g clip-path="url(#SvgjsClipPath1175)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(3.125,0,0,3.125,100,100)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="#2b1b12"><g transform="rotate(14 128 128)">
+    <polygon points="116,18 148,18 141,34 123,34"></polygon>
+    <polygon points="122,38 142,38 192,56 72,56"></polygon>
+    <polygon points="68,62 28,62 12,84 26,154 48,162 52,148 42,144 34,92 44,78 66,78"></polygon>
+    <polygon points="74,62 106,62 108,144 84,144"></polygon>
+    <polygon points="112,62 152,62 146,144 114,144"></polygon>
+    <polygon points="158,62 210,62 184,96 172,144 152,144"></polygon>
+    <polygon points="84,150 172,150 172,166 84,166"></polygon>
+    <polygon points="84,172 108,172 96,238 64,232"></polygon>
+    <path fill-rule="evenodd" d="
+      M114,172 L148,172 L156,238 L102,238 Z
+      M130,192 A6,6 0 1,0 130.01,192 Z
+    "></path>
+    <polygon points="154,172 174,172 194,232 162,238"></polygon>
+  </g></svg></g></g><defs><clipPath id="SvgjsClipPath1175"><rect width="1000" height="1000" x="0" y="0" rx="300" ry="300"></rect></clipPath></defs></svg>

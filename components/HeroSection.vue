@@ -28,8 +28,7 @@ const { t } = useLocale()
       <p class="hero-kicker">{{ t.hero.kicker }}</p>
 
       <h1 class="hero-title">
-        <span class="brand-kopi">Kopi</span>
-        <span class="brand-skb">SKB</span>
+        <span class="brand-kopi">Kopi</span>{{ ' ' }}<span class="brand-skb">SKB</span>
       </h1>
 
       <p class="hero-tagline brand-tagline">Sak Karepe Bakul</p>

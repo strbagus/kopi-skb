@@ -8,8 +8,7 @@ const { locale, setLocale, t } = useLocale()
       <a href="#top" class="brand-link" aria-label="Kopi SKB - Sak Karepe Bakul">
         <img src="/images/moka-mark.svg" alt="" class="brand-mark" width="28" height="28" />
         <span class="brand-text">
-          <span class="brand-kopi">Kopi</span>
-          <span class="brand-skb">SKB</span>
+          <span class="brand-kopi">Kopi</span>{{ ' ' }}<span class="brand-skb">SKB</span>
         </span>
       </a>
 

@@ -11,8 +11,7 @@ const year = new Date().getFullYear()
       <div class="footer-brand">
         <img src="/images/moka-mark.svg" alt="" class="footer-mark" width="32" height="32" />
         <p class="footer-title">
-          <span class="brand-kopi">Kopi</span>
-          <span class="brand-skb">SKB</span>
+          <span class="brand-kopi">Kopi</span>{{ ' ' }}<span class="brand-skb">SKB</span>
         </p>
         <p class="footer-tagline brand-tagline">Sak Karepe Bakul</p>
         <p class="footer-meta">{{ t.footer.note }} · © {{ year }} Kopi SKB</p>
